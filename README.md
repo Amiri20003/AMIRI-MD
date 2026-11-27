@@ -1,3 +1,4 @@
+![AMIRI-MD](https://files.catbox.moe/pj72tw.jpg)
 #  AMIRI-MD 👑
 ### AMIRI-MD - Ultimate WhatsApp Bot
 
