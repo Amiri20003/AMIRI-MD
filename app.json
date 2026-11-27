@@ -1,11 +1,11 @@
 {
-  "name": "JAWAD-MD",
+  "name": "HABIB-MD",
   "version": "3.0.0",
-  "description": "Javascript WhatsApp bot made by Jᴀᴡᴀᴅ TᴇᴄʜX",
+  "description": "Javascript WhatsApp bot made by habibulrahman Amiri",
   "website": "https://files.catbox.moe/neni8p.jpg",
   "logo": "https://files.catbox.moe/neni8p.jpg",
-  "keywords": ["jawad-md", "JAWAD XMD","jawad xmd","JAWAD-MD"],
-  "repository": "https://github.com/JawadTechXD/JAWAD-MD",
+  "keywords": ["habib-md", "JAWAD XMD","habibulrahman","HABIB-MD"],
+  "repository": "https://github.com/Habibulrahman/HABIB-MD",
   "success_url": "/",
   "stack": "container",
   "env": {
@@ -22,7 +22,7 @@
     "OWNER_NAME": {
       "description": "Put Owner Name Here",
       "required": true,
-      "value": "JawadTechX"
+      "value": "Habibulrahman"
     },
     "BOT_PIC": {
       "description": "add a pic url for bot dp",
@@ -30,9 +30,9 @@
       "value": "https://files.catbox.moe/pf270b.jpg"
     },
     "OWNER_NUMBER": {
-      "description": "Put only one Owner Number Here ie 92xxxxx",
+      "description": "Put only one Owner Number Here ie 93xxxxx",
       "required": true,
-      "value": "923427582273"
+      "value": "93708040738"
     },
     "ANTI_DELETE": {
       "description": "Can be set to 'inboxonly' to recover for personal chats only, 'chatsonly' to recover for groups and personal chats only or 'true' to recover all chats and status updates. Default is 'false'. You can set up this later using .antidelete",
@@ -40,9 +40,9 @@
       "value": "true"
     },
     "SUDO_NUMBERS": {
-      "description": "Put Sudo Numbers separated by comma Here ie 92xxxx,92xxxxx,92xxxxx. Sudos have same rights as owner(can command the bot). if you don't want leave the space empty",
+      "description": "Put Sudo Numbers separated by comma Here ie 93xxxx,93xxxxx,93xxxxx. Sudos have same rights as owner(can command the bot). if you don't want leave the space empty",
       "required": false,
-      "value": "923427582273"
+      "value": "93708040738"
     },
     "CHAT_BOT": {
       "description": "Put value to 'true' to enablle for all chats or 'inbox' to ebanle in pm(inbox) chats only or 'groups' to enable in groups only else false. You can set up this later using .chatbot",
@@ -124,18 +124,18 @@
     "ANTICALL_MSG": {
       "description": "Put Your own Anticall Message the bot will send after rejecting calls",
       "required": false,
-      "value": "*_📞 Auto Call Reject Mode Activated by JAWAD-MD. 📵 No Calls Allowed!_*"
+      "value": "*_📞 Auto Call Reject Mode Activated by HABIB-MD. 📵 No Calls Allowed!_*"
     },
     "BOT_NAME": {
       "description": "You can edit this but maintain font style for uniformity. Use 'Fonts Type Keyboard' for styles.",
       "required": false,
-      "value": "JAWAD-MD"
+      "value": "HABIB-MD"
     },
     
     "PACK_NAME": {
       "description": "You can enter your sticker pack name.",
       "required": false,
-      "value": "JAWAD-MD"
+      "value": "HABIB-MD"
     },
     "PREFIX": {
       "description": "Your Bot Prefix (default: .) You can put your own custom prefix",
